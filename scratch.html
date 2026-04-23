@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scratch Page | Jaden Mitchell</title>
+  <meta name="description" content="From-scratch page with custom CSS, media embeds, nested lists, and a live Tableau visualization.">
+  <link rel="stylesheet" href="css/scratch.css">
+</head>
+<body>
+  <header class="scratch-header" id="top">
+    <div class="hero-panel">
+      <p class="eyebrow">Scratch Page</p>
+      <h1>Why strategy is my favorite part of marketing</h1>
+      <p class="hero-copy">
+        Strategy shows how scattered ideas turn into a clear direction that people can actually follow.
+      </p>
+      <div class="link-row">
+        <a class="action-link" href="#tableau-section">Jump to the Tableau dashboard</a>
+        <a class="action-link secondary-link" href="app.html">Open the Brand Message Lab app</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="scratch-main">
+    <div class="content-grid">
+      <div class="story-card">
+        <h2>A visual reminder of the process</h2>
+        <img class="scratch-image" src="assets/scratch-visual.svg" alt="Custom illustration showing insight, story, and action.">
+        <p class="card-copy">
+          The best campaigns usually move through a simple sequence: find the useful insight, shape a strong story, and turn that story into action.
+        </p>
+      </div>
+
+      <div class="story-card">
+        <h2>My Creative Process</h2>
+        <ol class="nested-list">
+          <li>
+            Start with the audience
+            <ul>
+              <li>Listen for recurring pain points</li>
+              <li>Notice the language people already use</li>
+              <li>Look for the emotional stakes underneath the behavior</li>
+            </ul>
+          </li>
+          <li>
+            Find the tension
+            <ul>
+              <li>Identify what the audience wants versus what gets in the way</li>
+              <li>Choose one point of difference to emphasize</li>
+            </ul>
+          </li>
+          <li>
+            Turn the idea into execution
+            <ul>
+              <li>Write the simplest useful message first</li>
+              <li>Adjust the tone for the channel</li>
+              <li>Polish the layout so the message feels intentional</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="media-grid">
+      <div class="media-card">
+        <h2>Branding Values even in everyday life</h2>
+        <div class="video-frame">
+          <iframe src="https://www.youtube.com/embed/QRHCoU04Pe0" title="Personal Branding" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <div class="nav-card">
+        <h2>Navigation</h2>
+        <p class="card-copy">This page links back to the professional-looking pages and the interactive app.</p>
+        <div class="nav-links">
+          <a href="index.html">Professional Home</a>
+          <a href="resume.html">Resume Page</a>
+          <a href="portfolio.html">Portfolio Page</a>
+          <a href="app.html">Interactive App</a>
+          <a href="#top">Back to Top</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="tableau-card" id="tableau-section">
+      <p class="eyebrow">Live Tableau Embed</p>
+      <h2>Storm Tracking and Wind Speeds</h2>
+      <p class="card-copy">
+        You can interact with the dashboard below, or open the Tableau page directly in a new tab.
+      </p>
+      <div class="link-row">
+        <a class="action-link" href="https://public.tableau.com/views/RegionalSampleWorkbook/Storms?:showVizHome=no" target="_blank" rel="noopener noreferrer">Open Tableau in New Tab</a>
+      </div>
+        <iframe
+        class="tableau-frame"
+        src="https://public.tableau.com/views/RegionalSampleWorkbook/Storms?:showVizHome=no&:embed=true"
+        title="Interactive Tableau dashboard"
+        loading="lazy"></iframe>
+    </div>
+  </main>
+
+  <footer class="corner-footer">Built with HTML, CSS, Bootstrap, and custom assets.</footer>
+</body>
+</html>
