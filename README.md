@@ -1,12 +1,12 @@
 # Final Web Project Starter
 
-This folder contains a complete starter site for the assignment requirements.
+folder contains complete starter site for the assignment.
 
 ## Included Pages
 
-- `index.html` - professional landing page
+- `index.html` - landing page
 - `resume.html` - HTML resume page
-- `portfolio.html` - professional project page
+- `portfolio.html` - project page
 - `scratch.html` - from-scratch page with custom CSS, image, YouTube embed, anchor, and Tableau embed
 - `app.html` - single-page interactive web app
 
@@ -23,11 +23,9 @@ This folder contains a complete starter site for the assignment requirements.
 ## URLs To Submit
 
 - Main site URL:
-  `https://YOUR-USERNAME.github.io/REPOSITORY-NAME/`
+  `https://JadenMitchell10.github.io/REPOSITORY-NAME/`
 - Scratch page URL:
-  `https://YOUR-USERNAME.github.io/REPOSITORY-NAME/scratch.html`
+  `https://JadenMitchell10.github.io/REPOSITORY-NAME/scratch.html`
 ## Before You Submit
-
-- Replace any resume placeholder details with your exact information.
 - Test every page and link after publishing.
 - Make sure the Tableau embed and YouTube video load on the hosted version.
